@@ -178,26 +178,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 display: flex;
             }
             
-                         .nav-menu {
-                 position: fixed;
-                 top: 80px;
-                 left: -100%;
-                 width: 100%;
-                 height: calc(100vh - 80px);
-                 background: rgba(255, 255, 255, 0.95);
-                 backdrop-filter: blur(20px);
-                 flex-direction: column;
-                 justify-content: flex-start;
-                 align-items: center;
-                 padding-top: 2rem;
-                 transition: left 0.3s ease;
-                 gap: 2rem;
-             }
-            
-            .nav-menu.active {
-                left: 0;
-            }
-            
             .mobile-menu-toggle.active span:nth-child(1) {
                 transform: rotate(-45deg) translate(-5px, 6px);
             }
